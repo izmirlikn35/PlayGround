@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111822">
+  <meta name="description" content="Yankı Arenası — 150 özgün kahramanla iki kişilik taktik kart düellosu.">
+  <title>Yankı Arenası — Kahraman Kart Düellosu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Yankı Arenası ana sayfa"><span class="brand-mark">✦</span><span>YANKI <b>ARENASI</b><small>KAHRAMAN KART DÜELLOSU</small></span></a>
+    <div class="header-right"><span class="online-dot"></span><span>İKİ KİŞİLİK ARENA</span><button class="icon-btn" id="help-button" aria-label="Nasıl oynanır?">?</button></div>
+  </header>
+  <main id="app"><section class="loading-screen"><span class="loader"></span><p>Arena hazırlanıyor…</p></section></main>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section class="modal"><button class="modal-close" id="modal-close" aria-label="Kapat">×</button><span class="eyebrow">ARENA REHBERİ</span><h2 id="modal-title">Düellonun kuralları</h2><p>Her tur kristallerin yenilenir. Elinden bir kahraman seç; bedeli kadar kristal harcayarak onu sahaya çağır. Çağrılan kahraman hemen saldırır: karşısında rakip varsa onunla çarpışır, yoksa doğrudan rakip liderin canını azaltır.</p><p>En fazla beş kahraman sahada kalabilir. Rakibin liderinin canını <b>0</b> yapan düelloyu kazanır. Turunu bitirince sıra rakibe geçer.</p><div class="guide-stats"><span><b>150</b> özgün kahraman</span><span><b>30</b> can</span><span><b>5</b> saha yuvası</span></div></section></div>
+  <script src="cards.js"></script><script src="app.js"></script>
+</body>
+</html>
